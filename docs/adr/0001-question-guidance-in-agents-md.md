@@ -11,12 +11,13 @@
 ## 决定
 
 - 把 zhugeliang 里领域认知的部分抽到 `AGENTS.md`："点头不算理解""显式委托""补齐领域理解"。
-- zhugeliang 删掉这几条，改为指向 `AGENTS.md`。
+- zhugeliang 删掉这几条。
 - "什么时候要先补领域知识再做判断"仍由 zhugeliang 决定。
 
 ## 否决的做法
 
 - 要求留在 zhugeliang：不调用它时，提问不受约束。
+- 在 zhugeliang 里加一行指向 `AGENTS.md`：它本来就会加载，指向是多余的。
 
 ## 后果
 
